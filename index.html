@@ -1,0 +1,6465 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="utf-8">
+
+<title>日文常用語字典</title>
+
+<style>
+
+body{
+font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+margin:20px;
+background:#f5f5f5;
+}
+
+h1{
+text-align:center;
+}
+
+#search{
+width:100%;
+padding:10px;
+font-size:16px;
+margin-bottom:15px;
+}
+
+.filters{
+margin-bottom:15px;
+}
+
+.filters button{
+margin:4px;
+padding:6px 12px;
+cursor:pointer;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+th{
+background:#222;
+color:white;
+}
+
+td,th{
+border:1px solid #ddd;
+padding:10px;
+vertical-align:top;
+}
+
+.id{
+width:60px;
+}
+
+.jp{
+font-size:20px;
+font-weight:600;
+}
+
+.romaji{
+font-size:12px;
+color:#666;
+margin-top:2px;
+}
+
+.meaning{
+font-size:13px;
+color:#888;
+margin-top:2px;
+}
+
+.sentence-jp{
+margin-top:2px;
+}
+
+.sentence-zh{
+font-size:13px;
+color:#666;
+margin-top:4px;
+}
+
+.audio{
+cursor:pointer;
+background:none;
+border:none;
+font-size:16px;
+padding:0;
+margin-right:4px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>日文常用語字典</h1>
+
+<input
+id="search"
+placeholder="搜尋..."
+onkeyup="filterRows()">
+
+<div class="filters">
+
+<button onclick="setCategory('全部')">
+全部
+</button>
+
+
+<button onclick="setCategory('個人觀點')">
+個人觀點
+</button>
+
+
+
+<button onclick="setCategory('其它')">
+其它
+</button>
+
+
+
+<button onclick="setCategory('強調')">
+強調
+</button>
+
+
+
+<button onclick="setCategory('流程')">
+流程
+</button>
+
+
+
+<button onclick="setCategory('總結')">
+總結
+</button>
+
+
+
+<button onclick="setCategory('舉例')">
+舉例
+</button>
+
+
+
+<button onclick="setCategory('補充')">
+補充
+</button>
+
+
+
+<button onclick="setCategory('話題轉換')">
+話題轉換
+</button>
+
+
+
+<button onclick="setCategory('認同')">
+認同
+</button>
+
+
+
+<button onclick="setCategory('語感')">
+語感
+</button>
+
+
+
+<button onclick="setCategory('說明')">
+說明
+</button>
+
+
+
+<button onclick="setCategory('轉折')">
+轉折
+</button>
+
+
+
+</div>
+
+<table id="dictionary">
+
+<tr>
+
+<th>ID</th>
+<th>日文</th>
+<th>例句</th>
+
+</tr>
+
+
+
+<tr data-category="總結">
+
+<td class="id">
+001
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/001_つまり.m4a'
+).play()
+">
+▶
+</button>
+
+つまり
+
+</div>
+
+<div class="romaji">
+Tsumari
+</div>
+
+<div class="meaning">
+也就是說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/001_つまり.m4a'
+).play()
+">
+▶
+</button>
+
+つまり彼は来ないということです
+
+</div>
+
+<div class="sentence-zh">
+也就是說，他不會來。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="總結">
+
+<td class="id">
+002
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/002_言い換えれば.m4a'
+).play()
+">
+▶
+</button>
+
+言い換えれば
+
+</div>
+
+<div class="romaji">
+Iikaereba
+</div>
+
+<div class="meaning">
+換句話說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/002_言い換えれば.m4a'
+).play()
+">
+▶
+</button>
+
+言い換えれば同じ意味です
+
+</div>
+
+<div class="sentence-zh">
+換句話說，是同樣的意思。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="總結">
+
+<td class="id">
+003
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/003_要するに.m4a'
+).play()
+">
+▶
+</button>
+
+要するに
+
+</div>
+
+<div class="romaji">
+Yousuruni
+</div>
+
+<div class="meaning">
+總之
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/003_要するに.m4a'
+).play()
+">
+▶
+</button>
+
+要するに時間がないのです
+
+</div>
+
+<div class="sentence-zh">
+簡單來說，就是沒有時間。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="總結">
+
+<td class="id">
+004
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/004_結論として.m4a'
+).play()
+">
+▶
+</button>
+
+結論として
+
+</div>
+
+<div class="romaji">
+Ketsuron to shite
+</div>
+
+<div class="meaning">
+結論來說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/004_結論として.m4a'
+).play()
+">
+▶
+</button>
+
+結論として賛成です
+
+</div>
+
+<div class="sentence-zh">
+結論上我贊成。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="個人觀點">
+
+<td class="id">
+005
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/005_実は.m4a'
+).play()
+">
+▶
+</button>
+
+実は
+
+</div>
+
+<div class="romaji">
+Jitsu wa
+</div>
+
+<div class="meaning">
+其實
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/005_実は.m4a'
+).play()
+">
+▶
+</button>
+
+実はまだ決めていません
+
+</div>
+
+<div class="sentence-zh">
+其實我還沒決定。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="語感">
+
+<td class="id">
+006
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/006_やっぱり.m4a'
+).play()
+">
+▶
+</button>
+
+やっぱり
+
+</div>
+
+<div class="romaji">
+Yappari
+</div>
+
+<div class="meaning">
+果然
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/006_やっぱり.m4a'
+).play()
+">
+▶
+</button>
+
+やっぱり雨だった
+
+</div>
+
+<div class="sentence-zh">
+果然下雨了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="語感">
+
+<td class="id">
+007
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/007_さすがに.m4a'
+).play()
+">
+▶
+</button>
+
+さすがに
+
+</div>
+
+<div class="romaji">
+Sasuga ni
+</div>
+
+<div class="meaning">
+都已經這樣了
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/007_さすがに.m4a'
+).play()
+">
+▶
+</button>
+
+さすがにこの時間は遅い
+
+</div>
+
+<div class="sentence-zh">
+都這個時間了，已經太晚了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+008
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/008_とにかく.m4a'
+).play()
+">
+▶
+</button>
+
+とにかく
+
+</div>
+
+<div class="romaji">
+Tonikaku
+</div>
+
+<div class="meaning">
+總之先
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/008_とにかく.m4a'
+).play()
+">
+▶
+</button>
+
+とにかくやってみよう
+
+</div>
+
+<div class="sentence-zh">
+總之先試試看吧。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="舉例">
+
+<td class="id">
+009
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/009_たとえば.m4a'
+).play()
+">
+▶
+</button>
+
+たとえば
+
+</div>
+
+<div class="romaji">
+Tatoeba
+</div>
+
+<div class="meaning">
+例如
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/009_たとえば.m4a'
+).play()
+">
+▶
+</button>
+
+たとえば映画なら黒澤明が好きです
+
+</div>
+
+<div class="sentence-zh">
+例如電影的話，我喜歡黑澤明。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+010
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/010_ほとんど.m4a'
+).play()
+">
+▶
+</button>
+
+ほとんど
+
+</div>
+
+<div class="romaji">
+Hotondo
+</div>
+
+<div class="meaning">
+幾乎
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/010_ほとんど.m4a'
+).play()
+">
+▶
+</button>
+
+ほとんど終わりました
+
+</div>
+
+<div class="sentence-zh">
+幾乎完成了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="強調">
+
+<td class="id">
+011
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/011_なんといっても.m4a'
+).play()
+">
+▶
+</button>
+
+なんといっても
+
+</div>
+
+<div class="romaji">
+Nanto ittemo
+</div>
+
+<div class="meaning">
+畢竟
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/011_なんといっても.m4a'
+).play()
+">
+▶
+</button>
+
+なんといっても健康が大事です
+
+</div>
+
+<div class="sentence-zh">
+畢竟健康最重要。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+012
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/012_言っちゃ悪いけど.m4a'
+).play()
+">
+▶
+</button>
+
+言っちゃ悪いけど
+
+</div>
+
+<div class="romaji">
+Itcha warui kedo
+</div>
+
+<div class="meaning">
+雖然這樣說不好
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/012_言っちゃ悪いけど.m4a'
+).play()
+">
+▶
+</button>
+
+言っちゃ悪いけどそれは無理だ
+
+</div>
+
+<div class="sentence-zh">
+雖然這樣說不好，但那辦不到。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+013
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/013_いわば.m4a'
+).play()
+">
+▶
+</button>
+
+いわば
+
+</div>
+
+<div class="romaji">
+Iwaba
+</div>
+
+<div class="meaning">
+可以說是
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/013_いわば.m4a'
+).play()
+">
+▶
+</button>
+
+いわば人生の転機です
+
+</div>
+
+<div class="sentence-zh">
+可以說是人生的轉捩點。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="舉例">
+
+<td class="id">
+014
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/014_たとえて言うなら.m4a'
+).play()
+">
+▶
+</button>
+
+たとえて言うなら
+
+</div>
+
+<div class="romaji">
+Tatoete iunara
+</div>
+
+<div class="meaning">
+打個比方說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/014_たとえて言うなら.m4a'
+).play()
+">
+▶
+</button>
+
+たとえて言うなら宝くじみたいなものです
+
+</div>
+
+<div class="sentence-zh">
+打個比方，就像樂透彩券一樣。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+015
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/015_いずれにしても.m4a'
+).play()
+">
+▶
+</button>
+
+いずれにしても
+
+</div>
+
+<div class="romaji">
+Izure ni shitemo
+</div>
+
+<div class="meaning">
+無論如何
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/015_いずれにしても.m4a'
+).play()
+">
+▶
+</button>
+
+いずれにしても決めなければならない
+
+</div>
+
+<div class="sentence-zh">
+無論如何都必須做決定。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="轉折">
+
+<td class="id">
+016
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/016_どちらかといえば.m4a'
+).play()
+">
+▶
+</button>
+
+どちらかといえば
+
+</div>
+
+<div class="romaji">
+Dochira ka to ieba
+</div>
+
+<div class="meaning">
+硬要選的話
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/016_どちらかといえば.m4a'
+).play()
+">
+▶
+</button>
+
+どちらかといえば猫派です
+
+</div>
+
+<div class="sentence-zh">
+硬要選的話我是貓派。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="認同">
+
+<td class="id">
+017
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/017_あたりまえ.m4a'
+).play()
+">
+▶
+</button>
+
+あたりまえ
+
+</div>
+
+<div class="romaji">
+Atarimae
+</div>
+
+<div class="meaning">
+理所當然
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/017_あたりまえ.m4a'
+).play()
+">
+▶
+</button>
+
+それはあたりまえだ
+
+</div>
+
+<div class="sentence-zh">
+那是理所當然的。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="強調">
+
+<td class="id">
+018
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/018_どうしても.m4a'
+).play()
+">
+▶
+</button>
+
+どうしても
+
+</div>
+
+<div class="romaji">
+Doushitemo
+</div>
+
+<div class="meaning">
+無論如何
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/018_どうしても.m4a'
+).play()
+">
+▶
+</button>
+
+どうしても行きたい
+
+</div>
+
+<div class="sentence-zh">
+無論如何都想去。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+019
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/019_ぜんぜん.m4a'
+).play()
+">
+▶
+</button>
+
+ぜんぜん
+
+</div>
+
+<div class="romaji">
+Zenzen
+</div>
+
+<div class="meaning">
+完全不
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/019_ぜんぜん.m4a'
+).play()
+">
+▶
+</button>
+
+ぜんぜん分からない
+
+</div>
+
+<div class="sentence-zh">
+完全不懂。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="流程">
+
+<td class="id">
+020
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/020_そうすると.m4a'
+).play()
+">
+▶
+</button>
+
+そうすると
+
+</div>
+
+<div class="romaji">
+Sousuruto
+</div>
+
+<div class="meaning">
+這麼一來
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/020_そうすると.m4a'
+).play()
+">
+▶
+</button>
+
+そうすると問題が解決する
+
+</div>
+
+<div class="sentence-zh">
+這樣一來問題就解決了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="流程">
+
+<td class="id">
+021
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/021_そうすれば.m4a'
+).play()
+">
+▶
+</button>
+
+そうすれば
+
+</div>
+
+<div class="romaji">
+Sousureba
+</div>
+
+<div class="meaning">
+如果這麼做
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/021_そうすれば.m4a'
+).play()
+">
+▶
+</button>
+
+そうすれば間に合う
+
+</div>
+
+<div class="sentence-zh">
+這樣做就趕得上。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="流程">
+
+<td class="id">
+022
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/022_そうしたら.m4a'
+).play()
+">
+▶
+</button>
+
+そうしたら
+
+</div>
+
+<div class="romaji">
+Soushitara
+</div>
+
+<div class="meaning">
+然後
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/022_そうしたら.m4a'
+).play()
+">
+▶
+</button>
+
+そうしたら彼が来た
+
+</div>
+
+<div class="sentence-zh">
+然後他來了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="流程">
+
+<td class="id">
+023
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/023_そのためには.m4a'
+).play()
+">
+▶
+</button>
+
+そのためには
+
+</div>
+
+<div class="romaji">
+Sono tame ni wa
+</div>
+
+<div class="meaning">
+為了達成此事
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/023_そのためには.m4a'
+).play()
+">
+▶
+</button>
+
+そのためには努力が必要だ
+
+</div>
+
+<div class="sentence-zh">
+為了做到這點需要努力。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="流程">
+
+<td class="id">
+024
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/024_それで.m4a'
+).play()
+">
+▶
+</button>
+
+それで
+
+</div>
+
+<div class="romaji">
+Sorede
+</div>
+
+<div class="meaning">
+於是
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/024_それで.m4a'
+).play()
+">
+▶
+</button>
+
+それでどうなったの
+
+</div>
+
+<div class="sentence-zh">
+然後呢？
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="流程">
+
+<td class="id">
+025
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/025_それでは.m4a'
+).play()
+">
+▶
+</button>
+
+それでは
+
+</div>
+
+<div class="romaji">
+Soredewa
+</div>
+
+<div class="meaning">
+那麼
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/025_それでは.m4a'
+).play()
+">
+▶
+</button>
+
+それでは始めましょう
+
+</div>
+
+<div class="sentence-zh">
+那麼開始吧。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="強調">
+
+<td class="id">
+026
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/026_まして.m4a'
+).play()
+">
+▶
+</button>
+
+まして
+
+</div>
+
+<div class="romaji">
+Mashite
+</div>
+
+<div class="meaning">
+更何況
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/026_まして.m4a'
+).play()
+">
+▶
+</button>
+
+子供ならまだしもまして大人なのだから
+
+</div>
+
+<div class="sentence-zh">
+小孩還說得過去，更何況是大人。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="流程">
+
+<td class="id">
+027
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/027_まず.m4a'
+).play()
+">
+▶
+</button>
+
+まず
+
+</div>
+
+<div class="romaji">
+Mazu
+</div>
+
+<div class="meaning">
+首先
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/027_まず.m4a'
+).play()
+">
+▶
+</button>
+
+まず自己紹介します
+
+</div>
+
+<div class="sentence-zh">
+先自我介紹。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="轉折">
+
+<td class="id">
+028
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/028_むしろ.m4a'
+).play()
+">
+▶
+</button>
+
+むしろ
+
+</div>
+
+<div class="romaji">
+Mushiro
+</div>
+
+<div class="meaning">
+反而
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/028_むしろ.m4a'
+).play()
+">
+▶
+</button>
+
+むしろ良かったと思う
+
+</div>
+
+<div class="sentence-zh">
+我反而覺得這樣比較好。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="說明">
+
+<td class="id">
+029
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/029_基本的に.m4a'
+).play()
+">
+▶
+</button>
+
+基本的に
+
+</div>
+
+<div class="romaji">
+Kihonteki ni
+</div>
+
+<div class="meaning">
+基本上
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/029_基本的に.m4a'
+).play()
+">
+▶
+</button>
+
+基本的に賛成です
+
+</div>
+
+<div class="sentence-zh">
+基本上我贊成。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="轉折">
+
+<td class="id">
+030
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/030_逆に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+逆に言うと
+
+</div>
+
+<div class="romaji">
+Gyaku ni iu to
+</div>
+
+<div class="meaning">
+反過來說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/030_逆に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+逆に言うとチャンスでもある
+
+</div>
+
+<div class="sentence-zh">
+反過來說也是個機會。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="個人觀點">
+
+<td class="id">
+031
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/031_個人的には.m4a'
+).play()
+">
+▶
+</button>
+
+個人的には
+
+</div>
+
+<div class="romaji">
+Kojinteki ni wa
+</div>
+
+<div class="meaning">
+就我個人而言
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/031_個人的には.m4a'
+).play()
+">
+▶
+</button>
+
+個人的には好きです
+
+</div>
+
+<div class="sentence-zh">
+就我個人而言我喜歡。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="語感">
+
+<td class="id">
+032
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/032_一応.m4a'
+).play()
+">
+▶
+</button>
+
+一応
+
+</div>
+
+<div class="romaji">
+Ichiou
+</div>
+
+<div class="meaning">
+姑且
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/032_一応.m4a'
+).play()
+">
+▶
+</button>
+
+一応確認しました
+
+</div>
+
+<div class="sentence-zh">
+我姑且確認過了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="語感">
+
+<td class="id">
+033
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/033_とりあえず.m4a'
+).play()
+">
+▶
+</button>
+
+とりあえず
+
+</div>
+
+<div class="romaji">
+Toriaezu
+</div>
+
+<div class="meaning">
+先做再說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/033_とりあえず.m4a'
+).play()
+">
+▶
+</button>
+
+とりあえず帰ろう
+
+</div>
+
+<div class="sentence-zh">
+先回去再說。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="認同">
+
+<td class="id">
+034
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/034_確かに.m4a'
+).play()
+">
+▶
+</button>
+
+確かに
+
+</div>
+
+<div class="romaji">
+Tashikani
+</div>
+
+<div class="meaning">
+確實
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/034_確かに.m4a'
+).play()
+">
+▶
+</button>
+
+確かにその通りです
+
+</div>
+
+<div class="sentence-zh">
+確實如此。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="認同">
+
+<td class="id">
+035
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/035_なるほど.m4a'
+).play()
+">
+▶
+</button>
+
+なるほど
+
+</div>
+
+<div class="romaji">
+Naruhodo
+</div>
+
+<div class="meaning">
+原來如此
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/035_なるほど.m4a'
+).play()
+">
+▶
+</button>
+
+なるほどよく分かりました
+
+</div>
+
+<div class="sentence-zh">
+原來如此，我明白了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="認同">
+
+<td class="id">
+036
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/036_当たり前.m4a'
+).play()
+">
+▶
+</button>
+
+当たり前
+
+</div>
+
+<div class="romaji">
+Atarimae
+</div>
+
+<div class="meaning">
+理所當然
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/036_当たり前.m4a'
+).play()
+">
+▶
+</button>
+
+そんなの当たり前だ
+
+</div>
+
+<div class="sentence-zh">
+那是理所當然的。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="補充">
+
+<td class="id">
+037
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/037_ちなみに.m4a'
+).play()
+">
+▶
+</button>
+
+ちなみに
+
+</div>
+
+<div class="romaji">
+Chinamini
+</div>
+
+<div class="meaning">
+順帶一提
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/037_ちなみに.m4a'
+).play()
+">
+▶
+</button>
+
+ちなみに彼は台湾人です
+
+</div>
+
+<div class="sentence-zh">
+順帶一提，他是台灣人。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="舉例">
+
+<td class="id">
+038
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/038_例えば.m4a'
+).play()
+">
+▶
+</button>
+
+例えば
+
+</div>
+
+<div class="romaji">
+Tatoeba
+</div>
+
+<div class="meaning">
+例如
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/038_例えば.m4a'
+).play()
+">
+▶
+</button>
+
+例えばこういう方法があります
+
+</div>
+
+<div class="sentence-zh">
+例如有這樣的方法。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+039
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/039_また.m4a'
+).play()
+">
+▶
+</button>
+
+また
+
+</div>
+
+<div class="romaji">
+Mata
+</div>
+
+<div class="meaning">
+另外
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/039_また.m4a'
+).play()
+">
+▶
+</button>
+
+また後で連絡します
+
+</div>
+
+<div class="sentence-zh">
+我之後再聯絡你。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+040
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/040_そして.m4a'
+).play()
+">
+▶
+</button>
+
+そして
+
+</div>
+
+<div class="romaji">
+Soshite
+</div>
+
+<div class="meaning">
+然後
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/040_そして.m4a'
+).play()
+">
+▶
+</button>
+
+そして物語は続く
+
+</div>
+
+<div class="sentence-zh">
+然後故事繼續下去。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="轉折">
+
+<td class="id">
+041
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/041_しかし.m4a'
+).play()
+">
+▶
+</button>
+
+しかし
+
+</div>
+
+<div class="romaji">
+Shikashi
+</div>
+
+<div class="meaning">
+然而
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/041_しかし.m4a'
+).play()
+">
+▶
+</button>
+
+しかし問題は残っている
+
+</div>
+
+<div class="sentence-zh">
+然而問題仍然存在。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="轉折">
+
+<td class="id">
+042
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/042_でも.m4a'
+).play()
+">
+▶
+</button>
+
+でも
+
+</div>
+
+<div class="romaji">
+Demo
+</div>
+
+<div class="meaning">
+但是
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/042_でも.m4a'
+).play()
+">
+▶
+</button>
+
+でも面白かった
+
+</div>
+
+<div class="sentence-zh">
+但是很有趣。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+043
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/043_だから.m4a'
+).play()
+">
+▶
+</button>
+
+だから
+
+</div>
+
+<div class="romaji">
+Dakara
+</div>
+
+<div class="meaning">
+所以
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/043_だから.m4a'
+).play()
+">
+▶
+</button>
+
+だから言ったでしょう
+
+</div>
+
+<div class="sentence-zh">
+所以我早就說過了吧。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+044
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/044_なので.m4a'
+).play()
+">
+▶
+</button>
+
+なので
+
+</div>
+
+<div class="romaji">
+Nanode
+</div>
+
+<div class="meaning">
+因此
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/044_なので.m4a'
+).play()
+">
+▶
+</button>
+
+雨なので行きません
+
+</div>
+
+<div class="sentence-zh">
+因為下雨，所以不去了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="話題轉換">
+
+<td class="id">
+045
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/045_ところで.m4a'
+).play()
+">
+▶
+</button>
+
+ところで
+
+</div>
+
+<div class="romaji">
+Tokorode
+</div>
+
+<div class="meaning">
+話說回來
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/045_ところで.m4a'
+).play()
+">
+▶
+</button>
+
+ところで最近どうですか
+
+</div>
+
+<div class="sentence-zh">
+話說回來，最近如何？
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="說明">
+
+<td class="id">
+046
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/046_実際.m4a'
+).play()
+">
+▶
+</button>
+
+実際
+
+</div>
+
+<div class="romaji">
+Jissai
+</div>
+
+<div class="meaning">
+實際上
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/046_実際.m4a'
+).play()
+">
+▶
+</button>
+
+実際難しいです
+
+</div>
+
+<div class="sentence-zh">
+實際上很困難。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+047
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/047_本当に.m4a'
+).play()
+">
+▶
+</button>
+
+本当に
+
+</div>
+
+<div class="romaji">
+Hontou ni
+</div>
+
+<div class="meaning">
+真的
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/047_本当に.m4a'
+).play()
+">
+▶
+</button>
+
+本当にありがとう
+
+</div>
+
+<div class="sentence-zh">
+真的很謝謝你。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+048
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/048_意外と.m4a'
+).play()
+">
+▶
+</button>
+
+意外と
+
+</div>
+
+<div class="romaji">
+Igaito
+</div>
+
+<div class="meaning">
+意外地
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/048_意外と.m4a'
+).play()
+">
+▶
+</button>
+
+意外と簡単だった
+
+</div>
+
+<div class="sentence-zh">
+意外地很簡單。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+049
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/049_もちろん.m4a'
+).play()
+">
+▶
+</button>
+
+もちろん
+
+</div>
+
+<div class="romaji">
+Mochiron
+</div>
+
+<div class="meaning">
+當然
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/049_もちろん.m4a'
+).play()
+">
+▶
+</button>
+
+もちろん参加します
+
+</div>
+
+<div class="sentence-zh">
+當然會參加。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+050
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/050_むろん.m4a'
+).play()
+">
+▶
+</button>
+
+むろん
+
+</div>
+
+<div class="romaji">
+Muron
+</div>
+
+<div class="meaning">
+當然
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/050_むろん.m4a'
+).play()
+">
+▶
+</button>
+
+むろん異論はない
+
+</div>
+
+<div class="sentence-zh">
+當然沒有異議。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+051
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/051_たぶん.m4a'
+).play()
+">
+▶
+</button>
+
+たぶん
+
+</div>
+
+<div class="romaji">
+Tabun
+</div>
+
+<div class="meaning">
+大概
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/051_たぶん.m4a'
+).play()
+">
+▶
+</button>
+
+たぶん大丈夫です
+
+</div>
+
+<div class="sentence-zh">
+大概沒問題。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+052
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/052_おそらく.m4a'
+).play()
+">
+▶
+</button>
+
+おそらく
+
+</div>
+
+<div class="romaji">
+Osoraku
+</div>
+
+<div class="meaning">
+恐怕
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/052_おそらく.m4a'
+).play()
+">
+▶
+</button>
+
+おそらく間に合わない
+
+</div>
+
+<div class="sentence-zh">
+恐怕趕不上。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+053
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/053_きっと.m4a'
+).play()
+">
+▶
+</button>
+
+きっと
+
+</div>
+
+<div class="romaji">
+Kitto
+</div>
+
+<div class="meaning">
+一定
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/053_きっと.m4a'
+).play()
+">
+▶
+</button>
+
+きっと成功する
+
+</div>
+
+<div class="sentence-zh">
+一定會成功。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="強調">
+
+<td class="id">
+054
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/054_絶対に.m4a'
+).play()
+">
+▶
+</button>
+
+絶対に
+
+</div>
+
+<div class="romaji">
+Zettai ni
+</div>
+
+<div class="meaning">
+絕對
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/054_絶対に.m4a'
+).play()
+">
+▶
+</button>
+
+絶対に負けない
+
+</div>
+
+<div class="sentence-zh">
+絕對不會輸。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="說明">
+
+<td class="id">
+055
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/055_実際に.m4a'
+).play()
+">
+▶
+</button>
+
+実際に
+
+</div>
+
+<div class="romaji">
+Jissai ni
+</div>
+
+<div class="meaning">
+實際地
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/055_実際に.m4a'
+).play()
+">
+▶
+</button>
+
+実際に見てみた
+
+</div>
+
+<div class="sentence-zh">
+實際去看了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+056
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/056_特に.m4a'
+).play()
+">
+▶
+</button>
+
+特に
+
+</div>
+
+<div class="romaji">
+Tokuni
+</div>
+
+<div class="meaning">
+特別是
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/056_特に.m4a'
+).play()
+">
+▶
+</button>
+
+特に問題はない
+
+</div>
+
+<div class="sentence-zh">
+沒有特別的問題。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+057
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/057_主に.m4a'
+).play()
+">
+▶
+</button>
+
+主に
+
+</div>
+
+<div class="romaji">
+Omoi ni
+</div>
+
+<div class="meaning">
+主要地
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/057_主に.m4a'
+).play()
+">
+▶
+</button>
+
+主に映画を見ています
+
+</div>
+
+<div class="sentence-zh">
+主要是在看電影。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+058
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/058_だいたい.m4a'
+).play()
+">
+▶
+</button>
+
+だいたい
+
+</div>
+
+<div class="romaji">
+Daitai
+</div>
+
+<div class="meaning">
+大致上
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/058_だいたい.m4a'
+).play()
+">
+▶
+</button>
+
+だいたい分かった
+
+</div>
+
+<div class="sentence-zh">
+大致上明白了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+059
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/059_かなり.m4a'
+).play()
+">
+▶
+</button>
+
+かなり
+
+</div>
+
+<div class="romaji">
+Kanari
+</div>
+
+<div class="meaning">
+相當
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/059_かなり.m4a'
+).play()
+">
+▶
+</button>
+
+かなり疲れた
+
+</div>
+
+<div class="sentence-zh">
+相當累。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+060
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/060_ずいぶん.m4a'
+).play()
+">
+▶
+</button>
+
+ずいぶん
+
+</div>
+
+<div class="romaji">
+Zuibun
+</div>
+
+<div class="meaning">
+相當
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/060_ずいぶん.m4a'
+).play()
+">
+▶
+</button>
+
+ずいぶん変わったね
+
+</div>
+
+<div class="sentence-zh">
+改變了很多呢。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+061
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/061_まったく.m4a'
+).play()
+">
+▶
+</button>
+
+まったく
+
+</div>
+
+<div class="romaji">
+Mattaku
+</div>
+
+<div class="meaning">
+完全
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/061_まったく.m4a'
+).play()
+">
+▶
+</button>
+
+まったくその通りだ
+
+</div>
+
+<div class="sentence-zh">
+完全就是那樣。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+062
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/062_全く.m4a'
+).play()
+">
+▶
+</button>
+
+全く
+
+</div>
+
+<div class="romaji">
+Mattaku
+</div>
+
+<div class="meaning">
+完全
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/062_全く.m4a'
+).play()
+">
+▶
+</button>
+
+全く知りません
+
+</div>
+
+<div class="sentence-zh">
+完全不知道。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+063
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/063_少なくとも.m4a'
+).play()
+">
+▶
+</button>
+
+少なくとも
+
+</div>
+
+<div class="romaji">
+Sukunakutomo
+</div>
+
+<div class="meaning">
+至少
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/063_少なくとも.m4a'
+).play()
+">
+▶
+</button>
+
+少なくとも試してみよう
+
+</div>
+
+<div class="sentence-zh">
+至少先試試看。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+064
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/064_せめて.m4a'
+).play()
+">
+▶
+</button>
+
+せめて
+
+</div>
+
+<div class="romaji">
+Semete
+</div>
+
+<div class="meaning">
+至少
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/064_せめて.m4a'
+).play()
+">
+▶
+</button>
+
+せめて連絡してほしい
+
+</div>
+
+<div class="sentence-zh">
+至少希望你聯絡一下。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+065
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/065_一方で.m4a'
+).play()
+">
+▶
+</button>
+
+一方で
+
+</div>
+
+<div class="romaji">
+Ippou de
+</div>
+
+<div class="meaning">
+另一方面
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/065_一方で.m4a'
+).play()
+">
+▶
+</button>
+
+一方で課題もある
+
+</div>
+
+<div class="sentence-zh">
+另一方面也有課題。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+066
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/066_その一方で.m4a'
+).play()
+">
+▶
+</button>
+
+その一方で
+
+</div>
+
+<div class="romaji">
+Sono ippou de
+</div>
+
+<div class="meaning">
+另一方面
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/066_その一方で.m4a'
+).play()
+">
+▶
+</button>
+
+その一方で利点もある
+
+</div>
+
+<div class="sentence-zh">
+另一方面也有優點。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+067
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/067_結果的に.m4a'
+).play()
+">
+▶
+</button>
+
+結果的に
+
+</div>
+
+<div class="romaji">
+Kekkateki ni
+</div>
+
+<div class="meaning">
+結果來看
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/067_結果的に.m4a'
+).play()
+">
+▶
+</button>
+
+結果的に成功した
+
+</div>
+
+<div class="sentence-zh">
+結果成功了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+068
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/068_最終的に.m4a'
+).play()
+">
+▶
+</button>
+
+最終的に
+
+</div>
+
+<div class="romaji">
+Saishuuteki ni
+</div>
+
+<div class="meaning">
+最終來看
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/068_最終的に.m4a'
+).play()
+">
+▶
+</button>
+
+最終的に決まった
+
+</div>
+
+<div class="sentence-zh">
+最終決定了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="說明">
+
+<td class="id">
+069
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/069_具体的には.m4a'
+).play()
+">
+▶
+</button>
+
+具体的には
+
+</div>
+
+<div class="romaji">
+Gutaiteki ni wa
+</div>
+
+<div class="meaning">
+具體來說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/069_具体的には.m4a'
+).play()
+">
+▶
+</button>
+
+具体的には何をするのですか
+
+</div>
+
+<div class="sentence-zh">
+具體來說要做什麼？
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="說明">
+
+<td class="id">
+070
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/070_一般的に.m4a'
+).play()
+">
+▶
+</button>
+
+一般的に
+
+</div>
+
+<div class="romaji">
+Ippanteki ni
+</div>
+
+<div class="meaning">
+一般來說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/070_一般的に.m4a'
+).play()
+">
+▶
+</button>
+
+一般的に難しいと言われる
+
+</div>
+
+<div class="sentence-zh">
+一般認為很困難。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="說明">
+
+<td class="id">
+071
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/071_基本的には.m4a'
+).play()
+">
+▶
+</button>
+
+基本的には
+
+</div>
+
+<div class="romaji">
+Kihonteki ni wa
+</div>
+
+<div class="meaning">
+基本上
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/071_基本的には.m4a'
+).play()
+">
+▶
+</button>
+
+基本的には同じです
+
+</div>
+
+<div class="sentence-zh">
+基本上是一樣的。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="說明">
+
+<td class="id">
+072
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/072_実際には.m4a'
+).play()
+">
+▶
+</button>
+
+実際には
+
+</div>
+
+<div class="romaji">
+Jissai ni wa
+</div>
+
+<div class="meaning">
+實際上
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/072_実際には.m4a'
+).play()
+">
+▶
+</button>
+
+実際には違った
+
+</div>
+
+<div class="sentence-zh">
+實際上並不一樣。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+073
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/073_なお.m4a'
+).play()
+">
+▶
+</button>
+
+なお
+
+</div>
+
+<div class="romaji">
+Nao
+</div>
+
+<div class="meaning">
+另外
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/073_なお.m4a'
+).play()
+">
+▶
+</button>
+
+なお詳細は後日発表します
+
+</div>
+
+<div class="sentence-zh">
+詳細內容將於日後公布。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+074
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/074_なおかつ.m4a'
+).play()
+">
+▶
+</button>
+
+なおかつ
+
+</div>
+
+<div class="romaji">
+Naokatsu
+</div>
+
+<div class="meaning">
+而且
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/074_なおかつ.m4a'
+).play()
+">
+▶
+</button>
+
+なおかつ安い
+
+</div>
+
+<div class="sentence-zh">
+而且便宜。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+075
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/075_しかも.m4a'
+).play()
+">
+▶
+</button>
+
+しかも
+
+</div>
+
+<div class="romaji">
+Shikamo
+</div>
+
+<div class="meaning">
+而且
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/075_しかも.m4a'
+).play()
+">
+▶
+</button>
+
+しかも無料です
+
+</div>
+
+<div class="sentence-zh">
+而且免費。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+076
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/076_それに.m4a'
+).play()
+">
+▶
+</button>
+
+それに
+
+</div>
+
+<div class="romaji">
+Soreni
+</div>
+
+<div class="meaning">
+而且
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/076_それに.m4a'
+).play()
+">
+▶
+</button>
+
+それに便利だ
+
+</div>
+
+<div class="sentence-zh">
+而且很方便。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+077
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/077_そのうえ.m4a'
+).play()
+">
+▶
+</button>
+
+そのうえ
+
+</div>
+
+<div class="romaji">
+Sono ue
+</div>
+
+<div class="meaning">
+除此之外
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/077_そのうえ.m4a'
+).play()
+">
+▶
+</button>
+
+そのうえ早い
+
+</div>
+
+<div class="sentence-zh">
+除此之外還很快。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+078
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/078_加えて.m4a'
+).play()
+">
+▶
+</button>
+
+加えて
+
+</div>
+
+<div class="romaji">
+Kuwaete
+</div>
+
+<div class="meaning">
+此外
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/078_加えて.m4a'
+).play()
+">
+▶
+</button>
+
+加えて説明します
+
+</div>
+
+<div class="sentence-zh">
+另外補充說明。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+079
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/079_特に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+特に言うと
+
+</div>
+
+<div class="romaji">
+Tokuni iu to
+</div>
+
+<div class="meaning">
+特別來說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/079_特に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+特に言うと音楽が好きだ
+
+</div>
+
+<div class="sentence-zh">
+特別要說的話，我喜歡音樂。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+080
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/080_むやみに.m4a'
+).play()
+">
+▶
+</button>
+
+むやみに
+
+</div>
+
+<div class="romaji">
+Muyami ni
+</div>
+
+<div class="meaning">
+胡亂地
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/080_むやみに.m4a'
+).play()
+">
+▶
+</button>
+
+むやみに触らないでください
+
+</div>
+
+<div class="sentence-zh">
+請不要隨意觸碰。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+081
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/081_案外.m4a'
+).play()
+">
+▶
+</button>
+
+案外
+
+</div>
+
+<div class="romaji">
+Angai
+</div>
+
+<div class="meaning">
+意外地
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/081_案外.m4a'
+).play()
+">
+▶
+</button>
+
+案外簡単だった
+
+</div>
+
+<div class="sentence-zh">
+意外地很簡單。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+082
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/082_実質的に.m4a'
+).play()
+">
+▶
+</button>
+
+実質的に
+
+</div>
+
+<div class="romaji">
+Jisshitsuteki ni
+</div>
+
+<div class="meaning">
+實質上
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/082_実質的に.m4a'
+).play()
+">
+▶
+</button>
+
+実質的に同じ意味だ
+
+</div>
+
+<div class="sentence-zh">
+實質上是相同意思。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+083
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/083_率直に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+率直に言うと
+
+</div>
+
+<div class="romaji">
+Sotchoku ni iu to
+</div>
+
+<div class="meaning">
+坦白說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/083_率直に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+率直に言うと反対です
+
+</div>
+
+<div class="sentence-zh">
+坦白說我反對。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+084
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/084_正直に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+正直に言うと
+
+</div>
+
+<div class="romaji">
+Shoujiki ni iu to
+</div>
+
+<div class="meaning">
+老實說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/084_正直に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+正直に言うと覚えていない
+
+</div>
+
+<div class="sentence-zh">
+老實說我不記得了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+085
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/085_簡単に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+簡単に言うと
+
+</div>
+
+<div class="romaji">
+Kantan ni iu to
+</div>
+
+<div class="meaning">
+簡單來說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/085_簡単に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+簡単に言うと不可能です
+
+</div>
+
+<div class="sentence-zh">
+簡單來說就是不可能。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+086
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/086_厳密に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+厳密に言うと
+
+</div>
+
+<div class="romaji">
+Genmitsu ni iu to
+</div>
+
+<div class="meaning">
+嚴格來說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/086_厳密に言うと.m4a'
+).play()
+">
+▶
+</button>
+
+厳密に言うと違います
+
+</div>
+
+<div class="sentence-zh">
+嚴格來說不一樣。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+087
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/087_一般論として.m4a'
+).play()
+">
+▶
+</button>
+
+一般論として
+
+</div>
+
+<div class="romaji">
+Ippanron to shite
+</div>
+
+<div class="meaning">
+一般而言
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/087_一般論として.m4a'
+).play()
+">
+▶
+</button>
+
+一般論として正しい
+
+</div>
+
+<div class="sentence-zh">
+以一般論來說是正確的。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+088
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/088_常識的に.m4a'
+).play()
+">
+▶
+</button>
+
+常識的に
+
+</div>
+
+<div class="romaji">
+Joushikiteki ni
+</div>
+
+<div class="meaning">
+照常識來說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/088_常識的に.m4a'
+).play()
+">
+▶
+</button>
+
+常識的に考えて無理だ
+
+</div>
+
+<div class="sentence-zh">
+依常識判斷辦不到。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+089
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/089_理論上.m4a'
+).play()
+">
+▶
+</button>
+
+理論上
+
+</div>
+
+<div class="romaji">
+Rironjou
+</div>
+
+<div class="meaning">
+理論上
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/089_理論上.m4a'
+).play()
+">
+▶
+</button>
+
+理論上は可能だ
+
+</div>
+
+<div class="sentence-zh">
+理論上可行。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+090
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/090_現実には.m4a'
+).play()
+">
+▶
+</button>
+
+現実には
+
+</div>
+
+<div class="romaji">
+Genjitsu ni wa
+</div>
+
+<div class="meaning">
+現實上
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/090_現実には.m4a'
+).play()
+">
+▶
+</button>
+
+現実には難しい
+
+</div>
+
+<div class="sentence-zh">
+現實上很困難。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+091
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/091_幸いにも.m4a'
+).play()
+">
+▶
+</button>
+
+幸いにも
+
+</div>
+
+<div class="romaji">
+Saiwai ni mo
+</div>
+
+<div class="meaning">
+幸好
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/091_幸いにも.m4a'
+).play()
+">
+▶
+</button>
+
+幸いにも助かった
+
+</div>
+
+<div class="sentence-zh">
+幸好得救了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+092
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/092_残念ながら.m4a'
+).play()
+">
+▶
+</button>
+
+残念ながら
+
+</div>
+
+<div class="romaji">
+Zannen nagara
+</div>
+
+<div class="meaning">
+遺憾的是
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/092_残念ながら.m4a'
+).play()
+">
+▶
+</button>
+
+残念ながら中止になった
+
+</div>
+
+<div class="sentence-zh">
+很遺憾活動取消了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+093
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/093_驚いたことに.m4a'
+).play()
+">
+▶
+</button>
+
+驚いたことに
+
+</div>
+
+<div class="romaji">
+Odoroita koto ni
+</div>
+
+<div class="meaning">
+令人驚訝的是
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/093_驚いたことに.m4a'
+).play()
+">
+▶
+</button>
+
+驚いたことに成功した
+
+</div>
+
+<div class="sentence-zh">
+令人驚訝的是成功了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+094
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/094_幸運にも.m4a'
+).play()
+">
+▶
+</button>
+
+幸運にも
+
+</div>
+
+<div class="romaji">
+Kouun ni mo
+</div>
+
+<div class="meaning">
+幸運的是
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/094_幸運にも.m4a'
+).play()
+">
+▶
+</button>
+
+幸運にも当選した
+
+</div>
+
+<div class="sentence-zh">
+幸運地中獎了。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="舉例">
+
+<td class="id">
+095
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/095_例えば言うと.m4a'
+).play()
+">
+▶
+</button>
+
+例えば言うと
+
+</div>
+
+<div class="romaji">
+Tatoeba iu to
+</div>
+
+<div class="meaning">
+例如來說
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/095_例えば言うと.m4a'
+).play()
+">
+▶
+</button>
+
+例えば言うと映画のようなものだ
+
+</div>
+
+<div class="sentence-zh">
+例如來說，就像電影一樣。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+096
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/096_その結果.m4a'
+).play()
+">
+▶
+</button>
+
+その結果
+
+</div>
+
+<div class="romaji">
+Sono kekka
+</div>
+
+<div class="meaning">
+結果是
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/096_その結果.m4a'
+).play()
+">
+▶
+</button>
+
+その結果改善された
+
+</div>
+
+<div class="sentence-zh">
+結果獲得改善。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+097
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/097_結局.m4a'
+).play()
+">
+▶
+</button>
+
+結局
+
+</div>
+
+<div class="romaji">
+Kekkyoku
+</div>
+
+<div class="meaning">
+結果還是
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/097_結局.m4a'
+).play()
+">
+▶
+</button>
+
+結局行かなかった
+
+</div>
+
+<div class="sentence-zh">
+結果還是沒去。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+098
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/098_結局のところ.m4a'
+).play()
+">
+▶
+</button>
+
+結局のところ
+
+</div>
+
+<div class="romaji">
+Kekkyoku no tokoro
+</div>
+
+<div class="meaning">
+說到底
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/098_結局のところ.m4a'
+).play()
+">
+▶
+</button>
+
+結局のところ同じだ
+
+</div>
+
+<div class="sentence-zh">
+說到底還是一樣。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+099
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/099_要は.m4a'
+).play()
+">
+▶
+</button>
+
+要は
+
+</div>
+
+<div class="romaji">
+You wa
+</div>
+
+<div class="meaning">
+說穿了
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/099_要は.m4a'
+).play()
+">
+▶
+</button>
+
+要はやる気の問題だ
+
+</div>
+
+<div class="sentence-zh">
+說穿了是意願的問題。
+</div>
+
+</td>
+
+</tr>
+
+
+
+<tr data-category="其它">
+
+<td class="id">
+100
+</td>
+
+<td>
+
+<div class="jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/word/100_そもそも.m4a'
+).play()
+">
+▶
+</button>
+
+そもそも
+
+</div>
+
+<div class="romaji">
+Somosomo
+</div>
+
+<div class="meaning">
+說到底
+</div>
+
+</td>
+
+<td>
+
+<div class="sentence-jp">
+
+<button
+class="audio"
+onclick="
+new Audio(
+'audio/sentence/100_そもそも.m4a'
+).play()
+">
+▶
+</button>
+
+そもそも何が問題なの
+
+</div>
+
+<div class="sentence-zh">
+說到底問題是什麼？
+</div>
+
+</td>
+
+</tr>
+
+
+
+</table>
+
+<script>
+
+let currentCategory = "全部";
+
+function setCategory(cat){
+
+currentCategory = cat;
+
+filterRows();
+
+}
+
+function filterRows(){
+
+let q =
+document
+.getElementById("search")
+.value
+.toLowerCase();
+
+let rows =
+document
+.querySelectorAll(
+"#dictionary tr[data-category]"
+);
+
+rows.forEach(row => {
+
+let category =
+row.dataset.category;
+
+let categoryMatch =
+
+currentCategory === "全部"
+
+||
+
+category === currentCategory;
+
+let searchMatch =
+
+row.innerText
+.toLowerCase()
+.includes(q);
+
+row.style.display =
+
+(categoryMatch && searchMatch)
+
+? ""
+
+: "none";
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
